@@ -1,0 +1,34 @@
+color;black;
+border-radius;10px;
+font-weight;bold;
+}
+menu a:hover}
+background-color:ffaa00;
+}
+content}
+margin:20px;
+}
+(/style)
+(/head)
+(body)
+
+(header)
+(h1)brightbrains learning(/h1)
+(p)Fun learning for 4th graders(/p)
+(header)
+
+(div class="menu")
+(a href"#")math(/a)
+(a href="#")Science(/a)
+(a href="#")Reading(/a)
+(a href="#")Games(/a)
+(a href="#")Quiz(/a)
+(/div)
+
+(div class="content"
+(h2)Welcome(/h2)
+(p)Click a subject to start learning and have fun!</p>
+</div>
+
+</body>
+</html>
